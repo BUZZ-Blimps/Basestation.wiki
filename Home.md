@@ -1,7 +1,5 @@
 Welcome to the Basestation wiki!
 
-# SWAMP Blimps Basestation 🎈💻🎮
-
 ## Summary
 - The basestation is used as an interface between human operators and blimps
 - [BasestationV5](V5) is the latest working version (Web-based UI with ROS2)
